@@ -19,3 +19,8 @@ Este comando creara el archivo JAR especificando que el archivo se llamara "drma
 4) Para ejecutar el programa, desde la misma ventana de CMD ejecuta el siguiente comando:
 
 java -jar drmanager.jar
+
+5) Una vez ejecutado, el programa solicitara un usuario y contrasena. Al ser el primer arranque del programa puedes utilizar las credenciales de administrador: 
+
+USUARIO: administrador
+CONTRASENA: administrador
